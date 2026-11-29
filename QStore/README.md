@@ -9,7 +9,7 @@ QStore lets you scan, organize, generate, share, and cloud-sync QR codes in one 
 ## Download
 
 - **[QStore APK Website](https://qstore-mth-studio.vercel.app)**
-- **[Download QStore APK (QStore Google Drive)](https://qstore-mth-studio.vercel.app)**
+- **[Download QStore APK (QStore Google Drive)](https://drive.google.com/drive/folders/1v2vbH1q-jHNIav28Kb_H0y2hfR-VNim_?usp=sharing)**
 
 ### How to Install
 1. Visit the **QStore Website** link above and download the `.apk` file.

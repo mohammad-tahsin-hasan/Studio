@@ -29,7 +29,7 @@ LocKMe is a **100% free, offline-first Android focus and app-blocking app**. It 
 
 Download the latest LocKMe APK from the Google Drive folder below:
 
-- **[Download LocKMe APK (Google Drive Folder)](https://drive.google.com/drive/folders/YOUR_GOOGLE_DRIVE_FOLDER_ID)** *(replace `YOUR_GOOGLE_DRIVE_FOLDER_ID` with your actual Google Drive folder link)*
+- **[Download LocKMe APK (Google Drive Folder)](https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=sharing)** 
 
 > **Note:** When installing an APK directly on Android 13–15, if Android blocks Accessibility permission as a "Restricted Setting", see [Troubleshooting #2](#2-android-says-restricted-setting-when-enabling-accessibility).
 

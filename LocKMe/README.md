@@ -1,14 +1,16 @@
 # LocKMe
 
-**Take control. Protect your time.**
+**Take control. Protect your time.**  
+*Built by **MTH Studio***
 
-LocKMe is a **100% free, offline-first Android focus and app-blocking app**. It helps you stay focused by locking distracting apps during timed sessions—without accounts, subscriptions, ads, cloud sync, or internet access.
+LocKMe is a **100% free, offline-first Android focus and app-blocking app**. It helps you stay focused by locking distracting apps during timed sessions—without accounts, subscriptions, ads, analytics, or cloud sync.
 
 ---
 
 ## Table of Contents
 
 - [Why LocKMe?](#why-lockme)
+- [Privacy & Internet Usage](#privacy--internet-usage)
 - [Download](#download)
 - [Core Features](#core-features)
 - [Permissions Explained](#permissions-explained)
@@ -20,16 +22,25 @@ LocKMe is a **100% free, offline-first Android focus and app-blocking app**. It 
 ## Why LocKMe?
 
 - **Completely Free Forever:** No subscriptions, no paid tiers, no ads, no in-app purchases.
-- **100% Private & Offline:** LocKMe declares **no `INTERNET` permission**. Your focus history, Suitcases, routines, and backups never leave your device.
+- **100% Private & Local-First:** Your focus history, Suitcases, routines, and encrypted backups never leave your device.
 - **Zero Accounts:** Open the app and start focusing immediately—no sign-in required.
+
+---
+
+## Privacy & Internet Usage
+
+- **Internet Is Needed Only for Updates:** LocKMe requests the `INTERNET` permission **solely** to check for new releases (`version.json`) and download the signed release `.apk` from the configured public Google Drive folder when you tap **Check for Updates** in **Settings → App Updates**.
+- **No Telemetry or Tracking:** LocKMe sends zero analytics, crash reports, usage metrics, or personal data anywhere.
+- **No Cloud Sync:** All app data is stored locally on your device. Optional backups are exported as local AES-256-GCM encrypted `.lockme` files.
+- **Accessibility Privacy:** **LocKMe Focus Shield** only detects foreground app/launcher package names during active sessions—it **never** reads screen contents, keystrokes, passwords, or messages.
 
 ---
 
 ## Download
 
-Download the latest LocKMe APK from the Google Drive folder below:
+Download the latest LocKMe APK from the public Google Drive folder below (or update directly inside **Settings → App Updates**):
 
-- **[Download LocKMe APK (Google Drive Folder)](https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=sharing)** 
+- **[Download LocKMe APK (Google Drive Folder)](https://drive.google.com/drive/folders/1ocEZa8Vv28-8YAtNWAcnOTLL1uDW5It9?usp=drive_link)**
 
 > **Note:** When installing an APK directly on Android 13–15, if Android blocks Accessibility permission as a "Restricted Setting", see [Troubleshooting #2](#2-android-says-restricted-setting-when-enabling-accessibility).
 
@@ -73,19 +84,29 @@ Need to end a Strict Mode session early in a genuine emergency? You can use a **
 - **Calendar & Streaks:** Track your current streak, best streak, lifetime hours, and a 35-day activity heatmap.
 - **Analytics:** View totals, completed vs. parachute-exited sessions, average duration, and daily charts across **Today**, **This Week**, **This Month**, **This Year**, and **Lifetime**.
 
-### 7. Offline Ambient Sounds & Do Not Disturb
+### 7. Offline Ambient Sounds, Sound Timer & Do Not Disturb
 - **Built-in Ambient Sounds:** *Steady Rain*, *Ocean Waves*, *White Noise*, and *Distant City*—generated offline with seamless looping and volume control.
+- **Sound Duration Timer:** When an ambient sound is selected, choose how long it plays (**Entire Session**, **15 min**, **30 min**, or **1 hour**). The sound stops automatically when the timer ends without interrupting your focus session.
 - **Automatic Do Not Disturb (Optional):** Silences interruptions when a session starts and restores your prior state when it ends (never turning off DND if you already had it enabled before the session).
 
 ### 8. Encrypted Local Backup & Restore
 - Export your Suitcases, Routines, Settings, Focus History, Tower Progress, and Parachute History to an **AES-256-GCM passphrase-encrypted** `.lockme` file saved wherever you choose via Android's Storage Access Framework.
 - Restore requires your passphrase and cannot run while a focus session is active.
 
+### 9. Themes & Visual Customization
+- **11 Theme Modes:** `Light`, `Dark`, `Ash Dark`, `Red Dark`, `AMOLED Black`, `Warm Paper`, `Forest Dark`, `Nordic Slate`, `Midnight Indigo`, `Soft Mint`, and `System`.
+- **11 Accent Colors:** `Blockit Orange`, `Crimson Red`, `Dark Red`, `Olive Green`, `Ocean Blue`, `Arctic Cyan`, `Deep Indigo`, `Forest Emerald`, `Warm Amber`, `Violet Dusk`, and `Teal Sage`.
+
+### 10. Built-in App Updates (Public Google Drive Folder)
+- In **Settings → App Updates**, LocKMe checks your configured public Google Drive folder for `version.json` and the signed release `.apk`, compares `versionCode`, downloads the update with progress, and opens Android's package installer.
+- **Before updating:** Please export your data first using **Settings → Encrypted Local Backup**.
+- **Releasing an update:** Simply upload your signed release `.apk` and a `version.json` (`versionCode`, `versionName`, optional `changelog`) to the shared folder—no per-file links required.
+
 ---
 
 ## Permissions Explained
 
-LocKMe only asks for permissions needed for local focus features:
+LocKMe only asks for permissions needed for local focus features (plus optional update checks):
 
 | Permission | Why It Is Needed | What Happens If Disabled |
 | --- | --- | --- |
@@ -95,6 +116,8 @@ LocKMe only asks for permissions needed for local focus features:
 | **Exact Alarms** | Triggers scheduled Automatic Routines on time. | Routines use standard inexact alarms. |
 | **Do Not Disturb Access** | Optional automatic DND during focus sessions. | Sessions run normally without changing DND. |
 | **Battery Unrestricted** | Prevents aggressive OEM battery savers from stopping the timer. | Some manufacturers may kill background timers. |
+| **Internet** | Used **only** when checking for or downloading app updates from the public Google Drive folder. Never used for analytics, ads, or user data. | All core focus, blocking, sound, and backup features continue working 100% offline. |
+| **Install Unknown Apps** | Optional permission requested only when you tap **Install APK** after downloading an update. | Update APKs won't launch Android's installer until allowed. |
 
 ---
 
